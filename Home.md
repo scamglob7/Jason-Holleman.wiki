@@ -1,0 +1,1 @@
+`<a href="http://tntribune.com/community/local/african-american-jobs-threatened">Jason Holleman</a> District 24 Council Member`
